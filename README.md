@@ -1,234 +1,181 @@
-<!-- samir07niu · profile README · full CLI edition · black-hat layer -->
+<!-- Koushick-Mondal · profile README · Full-Stack + AI Engineer · all images live in /assets -->
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,50:0d1117,100:003300&text=CYBER07&fontSize=64&fontColor=00FF00&fontAlign=50&animation=twinkling&desc=BLACK%20HAT%20ENERGY%20%C2%B7%20WHITE%20HAT%20WORK&descAlign=50&descSize=14" width="100%" alt="CYBER07"/>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Koushick Mondal - Full-Stack Engineer, AI Engineer, Founder"/>
+</p>
 
-```console
-root@cyber07:~# ./initialize.sh --user samir07niu
-[ OK ] establishing secure shell ............ done
-[ OK ] loading offensive modules ........... done
-[ OK ] mounting /opt/arsenal ................ done
-[ OK ] bypassing small talk ................. done
+<p align="center">
+  <a href="https://koushickmondal.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-A78BFA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/koushick-mondal-4058a72b6/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mondalkoushick393@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Koushick-Mondal?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0d1117?style=for-the-badge&logo=github&logoColor=A78BFA" alt="Repositories"/></a>
+</p>
 
- ██████╗██╗   ██╗██████╗ ███████╗██████╗      ██████╗ ███████╗
-██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗    ██╔═████╗╚════██║
-██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝    ██║██╔██║    ██╔╝
-██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗    ████╔╝██║   ██╔╝
-╚██████╗   ██║   ██████╔╝███████╗██║  ██║    ╚██████╔╝   ██║
- ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝     ╚═════╝    ╚═╝
+<p align="center">
+  <img src="assets/terminal.svg" width="82%" alt="Terminal summary"/>
+</p>
 
-        S A M I R   R A J A   ·   EST. IN THE TERMINAL
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-      ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-      █  ⚠  WARNING: YOU HAVE ENTERED A MONITORED  █
-      █     SYSTEM. EVERY MOVE IS LOGGED.          █
-      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-           ☠  NO GODS · NO MASTERS · ONLY ROOT  ☠
-```
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=900&color=00FF00&center=true&width=640&lines=%24+whoami+>+samir_raja+%5BCYBER07%5D;root+access%3A+GRANTED;hunting+threats+in+the+dark...;forensics+%C2%B7+OSINT+%C2%B7+red+team;you+are+being+watched+%E2%98%A0" alt="typing animation"/>
-
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjRzZnV6bXZsOW4yaDJ2cmxydjQ4NzhlNGQ0YmVvZnBldGozNmpxOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L5aC2b3jRvURi/giphy.gif" width="100%" alt="matrix rain"/>
-
-</div>
+## `> whoami`
 
 ```console
-root@cyber07:~# ./wake_up_neo.sh
-Wake up, Neo...
-The Matrix has you.
-Follow the white rabbit. Knock, knock.
-
-          ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-       ▄█████████████████████▄
-      █████████████████████████
-      █████▀▀▀▀▀█████▀▀▀▀▀█████
-      ████   ▄▄▄█████▄▄▄   ████
-      ████  █████████████  ████
-      █████  ▀█████████▀  █████
-       ██████▄▄▄▄▄▄▄▄▄███████
-        ▀███████████████████▀
-           █ █ █ █ █ █ █
-          ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-   ☠  YOU TOOK THE RED PILL. WELCOME TO THE REAL WORLD.  ☠
+name       : Koushick Mondal
+roles      : Full-Stack Engineer · AI Engineer · Founder
+studying   : B.Tech CSE @ Lovely Professional University (2025-2029)
+working    : Software Engineer (AI code review) @ Handshake AI, Project Dynamo
+founder    : GrowBharat (EdTech + mentorship) · Co-Founder, CyberHiveX
+credentials: SIH 2024 Finalist · Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+location   : West Bengal, India
+status     : [ OPEN TO ] Full-Stack · Backend · AI/ML internships and early-career roles
 ```
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> ls ~/stack`
+
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Tech stack: languages, frontend, backend, AI, data, devops"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> ./projects --featured`
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://care-sync-ai-lyart.vercel.app"><img src="assets/project-caresync.svg" alt="CareSync AI"/></a><br/>
+      <a href="https://care-sync-ai-lyart.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Koushick-Mondal/CareSync-AI"><b>Repository</b></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://orcamarinasih.office-11b.workers.dev"><img src="assets/project-orca.svg" alt="ORCA"/></a><br/>
+      <a href="https://orcamarinasih.office-11b.workers.dev"><b>Live demo</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/project-vault.svg" alt="Vault"/><br/>
+      <sub>Work in progress · repository coming soon</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Koushick-Mondal/fraud-ai"><img src="assets/project-fraudai.svg" alt="Fraud AI"/></a><br/>
+      <a href="https://github.com/Koushick-Mondal/fraud-ai"><b>Repository</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Koushick-Mondal/INFINITY-AI"><img src="assets/project-infinity.svg" alt="INFINITY AI"/></a><br/>
+      <a href="https://github.com/Koushick-Mondal/INFINITY-AI"><b>Repository</b></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Koushick-Mondal/N.E.S.T"><img src="assets/project-nest.svg" alt="N.E.S.T."/></a><br/>
+      <a href="https://github.com/Koushick-Mondal/N.E.S.T"><b>Repository</b></a>
+    </td>
+  </tr>
+</table>
+
+> **Also building:** [GrowBharat](https://github.com/Koushick-Mondal/Grow-Bharat) (EdTech + mentorship platform) and [CyberHiveX](https://github.com/Koushick-Mondal/CyberHiveX) (AI security).
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> cat experience.log`
 
 ```console
-root@cyber07:~# whoami
-samir_raja (CYBER07)
-Cyber Crime Investigator & Offensive Security Researcher
-Founder & CEO - CyberHiveX Technologies
-BCA Cyber Security, Noida International University (2025-28)
-
-root@cyber07:~# cat /etc/motd
-"I don't just find vulnerabilities;
- I architect the autonomous systems that hunt them."
-> Threats are inevitable. Autonomous defense is the only solution.
+2026-07 → now   Software Engineer ········ Handshake AI (Project Dynamo)
+                 reviews AI-generated code, checks correctness, debugs via GitHub + terminal
+2026-05 → now   Founder & CEO ············ GrowBharat
+                 EdTech + mentorship platform: career exploration, mentors, opportunities
+2026-09 → now   Co-Founder ··············· CyberHiveX
+                 team coordination, planning and delivery
+2026-05 → 08    Full-Stack Intern ········ Prashant Kumar LTD (Remote, London)
+                 responsive web apps; reported performance and security issues
 ```
 
----
+## `> ./journey`
 
-```console
-root@cyber07:~# neofetch
+<p align="center">
+  <img src="assets/journey.svg" width="100%" alt="Engineering journey timeline"/>
+</p>
 
- ██████╗ ███████╗      samir@cyber07
-██╔═████╗╚════██║      ─────────────────────────────
-██║██╔██║    ██╔╝      OS:       Kali Linux (home base)
-████╔╝██║   ██╔╝       Host:     NIU - BCA Cyber Security
-╚██████╔╝   ██║        Kernel:   offensive-security
- ╚═════╝    ╚═╝        Shell:    forensics · OSINT · red team
-                       Clearance: APCSIP-2026 Intern (UP Police)
-                       Uptime:   building, not waiting
-                       Status:   [ NOT FOR HIRE - ON A MISSION ]
-```
+<img src="assets/divider.svg" width="100%" alt=""/>
 
----
+## `> grep -R "achievements" ./career`
 
-### `root@cyber07:~# ls -la ~/arsenal/`
+<p align="center">
+  <img src="assets/achievements.svg" width="100%" alt="Achievements"/>
+</p>
 
-```console
-drwxr-xr-x  ODIN-Forensicator/        # tactical forensic suite - WebRTC/VoIP
-                                      # interception intel, EDL extraction,
-                                      # Crypt15 decryption, number OSINT [CLASSIFIED]
-drwxr-xr-x  Enterprise-Threat-Intel/  # real-time threat intel + node mapping
-                                      # FastAPI · Golang · PostgreSQL [ACTIVE]
-drwxr-xr-x  project-jaal/             # autonomous anti-"digital arrest" AI -
-                                      # scambaiting voice agent, FIR-ready evidence
-drwxr-xr-x  rakshak-ai/               # CyberHiveX document forensics engine -
-                                      # fake invoice detection, 32/32 tests green
-```
-
-**Deployed & public:**
-
-| Binary | Function | Link |
-|---|---|---|
-| `cyber-sentry-hub` | Local password vault - Fernet-encrypted, zero cloud | [repo](https://github.com/samir07niu/Cyber-Sentry-Hub) |
-| `ccc-training-manual` | 30-module cyber crime investigation manual for Police/LEA - one module drops daily | [repo](https://github.com/samir07niu/ccc-training-manual) |
-| `ccc-study-notes` | My CCC course notes, in the open, module by module | [repo](https://github.com/samir07niu/ccc-study-notes) |
-| `panther-hash-cracker` | MD5 dictionary-attack tool | [repo](https://github.com/samir07niu/Panther-Hash-Cracker) |
-| `panther-intelligence-bot` | Security simulation & utility bot | [repo](https://github.com/samir07niu/Panther-Intelligence-bot) |
-| `portfolio` | This operator's public face | [repo](https://github.com/samir07niu/Samir-Cyber-Portfolio) |
-
----
-
-### `root@cyber07:~# cat skills.json`
-
-```json
-{
-  "languages":   ["Python", "C", "C++", "Golang", "Bash", "TypeScript", "SQL", "Kotlin"],
-  "domains":     ["digital forensics", "OSINT", "VAPT", "red teaming", "malware analysis",
-                  "threat intelligence", "cyber criminology"],
-  "backend":     ["FastAPI", "Flask", "PostgreSQL", "MySQL", "SQLite", "Docker"],
-  "playground":  ["Kali Linux", "Ubuntu", "Windows internals"],
-  "daily_tools": ["git", "vim", "vscode", "postman", "wireshark", "nmap"]
-}
-```
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,go,bash,linux,kali,fastapi,postgres,docker,git,github,vscode,vim,postman&theme=dark&perline=8" alt="arsenal icons"/>
-
----
-
-### `root@cyber07:~# history | grep -E "clearance|honors"`
-
-```console
-$ APCSIP-2026 .............. Cyber Security Intern, Amroha Police (UP Police)
-                             O.D.I.N. deployed; recognition letter signed by SP Amroha
-$ FutureCrime Summit 2026 .. Technical volunteer, Bharat Mandapam, New Delhi
-                             Certificate of Appreciation - Prof. Triveni Singh, Ex-IPS
-$ Code Odyssey ............. Hackathon - 1st Prize
-$ AWS ...................... Club Head, AWS Student Builder Group @ NIU
-$ LEA_collab ............... Real-time threat intelligence work with law enforcement
-```
-
----
-
-### `root@cyber07:~# ./darkside.sh --enter`
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=800&color=FF0000&width=560&lines=scanning+perimeter...;intrusion+detected+%E2%98%A0;counterstrike%3A+DEPLOYED;sudo+rm+-rf+%2Fdoubt+%2Ffear+%2Flimits" alt="darkside typing"/>
-
-```console
-$ nmap -sS -A cyberspace --top-threats
-PORT        STATE   SERVICE        THREAT
-1930/tcp    open    scam-call-centers   [JAAL deployed - baiting in progress]
-phishing    open    fake-banks          [takedown requested]
-darkweb     open    data-markets        [under watch]
-you         open    reading-this        [no threat detected - welcome]
-
-$ ./exploit --target mediocrity
-[████████████████████] 100% SYSTEM COMPROMISED
-...just kidding. this is a profile, not a crime scene.
-the real exploits run in labs, on paper, with the law on my side.
-
-$ tail -f /var/log/intrusions.log
-[blocked]  185.×××.×××.××  script-kiddie scan ......... dropped
-[honeypot] 42 bots walked into the trap today ......... logged & reported
-[blocked]  brute-force on /admin ...................... nice try ☠
-[alert]    unknown node probing the perimeter .......... already watching it
-
-$ cat /root/.classified/access.level
-████████████████████████████████████ 100% ROOT
-clearance: BEYOND TOP SECRET - this file should not exist.
-
-$ alias blackhat
-alias blackhat='echo "the hat is black. the work protects people."'
-```
-
-<img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="26" alt="target"/> <samp>look: black hat · kaam: awaam ki hifazat · yahi is profile ka sach hai</samp>
-
----
-
-### `root@cyber07:~# ./github_stats --fetch --live`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=samir07niu&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF00&icon_color=00FF00&text_color=c9d1d9&count_private=true&include_all_commits=true&border_radius=0" height="165" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=samir07niu&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=c9d1d9&langs_count=6&border_radius=0" height="165" alt="top languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=samir07niu&theme=radical&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakLabel=00FF00&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=484f58&border_radius=0" width="86%" alt="streak"/>
+<details>
+<summary><b>Certifications, community and leadership</b></summary>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=samir07niu&theme=react-dark&bg_color=0D1117&color=00FF00&line=FF0000&point=c9d1d9&area=true&hide_border=true" width="86%" alt="activity graph - live attack map"/>
+| Certifications | |
+|---|---|
+| Oracle Cloud Infrastructure 2025 | Certified Foundations Associate |
+| SQL (Basic) · Problem Solving (Basic) | Skill certificates |
+| Walmart | Advanced Software Engineering job simulation |
+| Forage (Sep 2026) | Tata GenAI-powered Data Analytics · Deloitte Australia Technology |
 
-<br/>
+| Programme | Role |
+|---|---|
+| Mad Monkey AI Inc. | Campus Director Intern (Founder's Office) |
+| GeeksforGeeks | Campus Mantri |
+| IIT Kharagpur · IIT Bombay · IIT Delhi | Campus Ambassador |
+| ICPC · Elite Coders · Thore Network | Campus Ambassador |
+| Internshala | Student Partner |
 
-<img src="https://github-profile-trophy.vercel.app/?username=samir07niu&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" width="86%" alt="trophy case"/>
+</details>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://komarev.com/ghpvc/?username=samir07niu&style=flat-square&color=00FF00&label=sys.views" alt="views"/>
+## `> ./github_stats --live`
 
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Koushick-Mondal&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C4B5FD&border_radius=12" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koushick-Mondal&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&border_radius=12" height="165" alt="Top languages"/>
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Koushick-Mondal&background=0D1117&stroke=312E81&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&border=312E81&border_radius=12" width="86%" alt="GitHub streak"/>
+</p>
 
-### `root@cyber07:~# cat contact.txt`
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Koushick-Mondal&theme=react-dark&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="92%" alt="Activity graph"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Koushick-Mondal/Koushick-Mondal/output/github-snake-dark.svg" width="92%" alt="Contribution snake"/>
+  <br/>
+  <sub><code>&gt; the snake eats my commits. feed it daily.</code></sub>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `> cat now.txt`
 
 ```console
-$ open_channel --secure
-> email ....... samircyber0007@gmail.com
-> github ...... github.com/samir07niu
-> response .... LEA collaborations, OSINT investigations and deep-tech
-                cybersecurity projects - bring a real problem.
+BUILDING
+  > Vault: distributed object storage in Go
+  > AI-powered full-stack products (CareSync AI, ORCA)
+  > GrowBharat and CyberHiveX
+
+EXPLORING
+  > agentic workflows and multi-agent reasoning
+  > LLM application design and evaluation
+  > fault-tolerant backend systems
+
+OPEN TO
+  > Full-Stack / Backend / AI Engineer internships and early-career roles
 ```
 
-<a href="mailto:samircyber0007@gmail.com"><img src="https://img.shields.io/badge/-TRANSMIT_MESSAGE-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF00" alt="email"/></a>
-<a href="https://github.com/samir07niu"><img src="https://img.shields.io/badge/-RETURN_TO_BASE-0d1117?style=for-the-badge&logo=github&logoColor=00FF00" alt="github"/></a>
+<p align="center">
+  <a href="mailto:mondalkoushick393@gmail.com"><img src="https://img.shields.io/badge/-TRANSMIT_MESSAGE-0d1117?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/koushick-mondal-4058a72b6/"><img src="https://img.shields.io/badge/-CONNECT_ON_LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/></a>
+  <a href="https://koushickmondal.vercel.app"><img src="https://img.shields.io/badge/-VIEW_PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="Portfolio"/></a>
+</p>
 
-```console
-root@cyber07:~# exit
-logout
-// connection terminated by foreign host - but the hunt continues.
-```
+<p align="center"><sub><i>"Simplicity is prerequisite for reliability." - Edsger W. Dijkstra</i></sub></p>
 
-### `root@cyber07:~# ./snake.exe`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/samir07niu/samir07niu/output/github-contribution-grid-snake-dark.svg" alt="contribution snake"/>
-
-`> the snake eats my commits. feed it daily.`
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:003300,50:0d1117,100:000000&section=footer&animation=twinkling" width="100%" alt="footer wave"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
